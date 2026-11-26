@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+!.env.*.example
+lefthook-local.yml
+lefthook-local.yaml
+.DS_Store
